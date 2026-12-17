@@ -1,6 +1,8 @@
 # Newest first. `date` is shown in the left gutter, `text` may contain inline HTML links.
 # Quote dates to preserve trailing zeros in month labels.
 # `limit` in _layouts/home.html controls how many appear in the sidebar.
+- date: "2026.12"
+  text: '<a href="https://arxiv.org/abs/2610.07946">SALT</a> was <strong>accepted</strong> at <strong>ICLR 2027</strong>.'
 - date: "2026.10"
   text: 'Attended <strong>EMNLP 2026</strong> in Budapest, Hungary.'
 - date: "2026.08"

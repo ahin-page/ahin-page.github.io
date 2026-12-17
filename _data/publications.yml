@@ -1,14 +1,15 @@
 - title: "Adapting Vision-Language-Action Models to Unknown Visual Disruptions During Execution"
   authors: Ahin Lee, Jinwoo Seo, Youngsoo Jang, Taesik Gong
   url: https://arxiv.org/abs/2610.07946
-  venue: arXiv preprint arXiv:2610.07946, 2026.
-  venue_short: Preprint
-  year: 2026
-  order: 202699
+  venue: ICLR 2027 (24% acceptance rate)
+  tier: Top-Tier
+  venue_short: Conference
+  year: 2027
+  order: 202700
 - title: "ACE: Adapter Consolidation across Experts for Parameter-Efficient Fine-Tuning of MoE LLMs"
   authors: Ahin Lee, Sehyun Yun, Joonha Park, Taesik Gong
   url: https://arxiv.org/abs/2609.06072
-  venue: EMNLP 2026 Main
+  venue: EMNLP 2026 Main (15.31% acceptance rate)
   tier: Top-Tier
   venue_short: Conference
   year: 2026
