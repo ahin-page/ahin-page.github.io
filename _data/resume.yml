@@ -76,6 +76,7 @@ experience:
         url: https://uai-lab.com/
     details:
       - Efficient MoE Fine-tuning
+      - Test-Time Adaptation for Physical AI
 
 skills:
   - Python
